@@ -65,7 +65,7 @@ export default function Home() {
       </nav>
 
       <section className="scene scene-cover is-visible" id="opening">
-        <img className="cover-image slow-zoom" src="/club-aerial.png" alt="نمای هوایی باشگاه سوارکاری ماکان" />
+        <img className="cover-image slow-zoom" src="/club-aerial-clean.png" alt="نمای هوایی باشگاه سوارکاری ماکان" />
         <div className="cover-wash" />
         <div className="cover-copy motion">
           <span className="kicker">پیشنهاد همکاری تجاری</span>
@@ -92,7 +92,7 @@ export default function Home() {
       </section>
 
       <section className="scene split jade" id="outcomes">
-        <figure className="full-media motion"><img src="/club-aerial-wide.png" alt="نمای هوایی مجموعه ماکان" /></figure>
+        <figure className="full-media motion"><img src="/club-aerial-wide-clean.png" alt="نمای هوایی مجموعه ماکان" /></figure>
         <div className="split-copy motion delay-1">
           <span className="chapter light">۰۲ / دستاوردهای مورد انتظار</span>
           <h2>یک هویت منسجم،<br />در تمام نقاط تماس.</h2>
@@ -112,7 +112,7 @@ export default function Home() {
           <div className="exchange"><span>توان خلاق مارکووا</span><i>⇄</i><span>ظرفیت محیطی ماکان</span></div>
         </div>
         <figure className="editorial-media collage motion delay-1">
-          <img src="/arena-lounge.png" alt="نمای واقعی مانژ و فضای باشگاه" />
+          <img src="/arena-lounge-clean.png" alt="نمای واقعی مانژ و فضای باشگاه" />
           <img src="/entrance-mockup.png" alt="ماکاپ ورودی باشگاه" />
           <Caption>همکاری تهاتری / منفعت متقابل</Caption>
         </figure>
@@ -130,8 +130,8 @@ export default function Home() {
           </ul>
         </div>
         <figure className="editorial-media portrait-stack motion delay-1">
-          <img src="/arena-rail.png" alt="نمای واقعی مانژ ماکان" />
-          <img src="/club-ground.png" alt="محوطه واقعی باشگاه ماکان" />
+          <img src="/arena-rail-clean.png" alt="نمای واقعی مانژ ماکان" />
+          <img src="/club-ground-clean.png" alt="محوطه واقعی باشگاه ماکان" />
           <Caption>لوکیشن واقعی / پایه‌ی تولیدات آینده</Caption>
         </figure>
       </section>
@@ -174,7 +174,7 @@ export default function Home() {
           </ul>
         </div>
         <figure className="editorial-media cutout motion delay-1">
-          <img src="/club-ground.png" alt="محوطه باشگاه ماکان" />
+          <img src="/club-ground-clean.png" alt="محوطه باشگاه ماکان" />
           <Caption>زیرساخت واقعی ماکان / بستر اجرای همکاری</Caption>
         </figure>
       </section>
@@ -194,7 +194,7 @@ export default function Home() {
       </section>
 
       <section className="scene closing" id="next">
-        <img className="closing-bg slow-zoom" src="/club-aerial.png" alt="نمای هوایی باشگاه ماکان" />
+        <img className="closing-bg slow-zoom" src="/club-aerial-clean.png" alt="نمای هوایی باشگاه ماکان" />
         <div className="closing-shade" />
         <div className="closing-copy motion">
           <span className="chapter light">۰۹ / گام‌های بعدی</span>
