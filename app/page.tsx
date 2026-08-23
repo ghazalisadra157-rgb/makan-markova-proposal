@@ -15,6 +15,9 @@ const scenes = [
   { id: 'next', label: 'گام بعدی' },
 ];
 
+const pagesBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+const asset = (path: string) => `${pagesBasePath}${path}`;
+
 function scrollToScene(index: number) {
   document.getElementById(scenes[index]?.id)?.scrollIntoView({ behavior: 'smooth' });
 }
@@ -65,7 +68,7 @@ export default function Home() {
       </nav>
 
       <section className="scene scene-cover is-visible" id="opening">
-        <img className="cover-image slow-zoom" src="/club-aerial-clean.png" alt="نمای هوایی باشگاه سوارکاری ماکان" />
+        <img className="cover-image slow-zoom" src={asset('/club-aerial-clean.png')} alt="نمای هوایی باشگاه سوارکاری ماکان" />
         <div className="cover-wash" />
         <div className="cover-copy motion">
           <span className="kicker">پیشنهاد همکاری تجاری</span>
@@ -73,7 +76,7 @@ export default function Home() {
           <p>همکاری تهاتری، تولید محتوا و اسپانسرینگ محیطی</p>
         </div>
         <div className="cover-logos motion delay-2">
-          <img src="/makan-logo.png" alt="لوگوی ماکان" /><span /><img src="/markova-logo.jpg" alt="لوگوی مارکووا" />
+          <img src={asset('/makan-logo.png')} alt="لوگوی ماکان" /><span /><img src={asset('/markova-logo.jpg')} alt="لوگوی مارکووا" />
         </div>
         <button className="scroll-cue" onClick={() => scrollToScene(1)} aria-label="رفتن به بخش بعد">↓</button>
       </section>
@@ -86,13 +89,13 @@ export default function Home() {
           <small>پیشنهاد اولیه برای آغاز مذاکره</small>
         </div>
         <figure className="editorial-media cutout motion delay-1">
-          <img src="/entrance-mockup.png" alt="ماکاپ حضور مشترک در ورودی باشگاه" />
+          <img src={asset('/entrance-mockup.png')} alt="ماکاپ حضور مشترک در ورودی باشگاه" />
           <Caption>ورودی باشگاه / تصویر پیشنهادی حضور مشترک</Caption>
         </figure>
       </section>
 
       <section className="scene split jade" id="outcomes">
-        <figure className="full-media motion"><img src="/club-aerial-wide-clean.png" alt="نمای هوایی مجموعه ماکان" /></figure>
+        <figure className="full-media motion"><img src={asset('/club-aerial-wide-clean.png')} alt="نمای هوایی مجموعه ماکان" /></figure>
         <div className="split-copy motion delay-1">
           <span className="chapter light">۰۲ / دستاوردهای مورد انتظار</span>
           <h2>یک هویت منسجم،<br />در تمام نقاط تماس.</h2>
@@ -112,8 +115,8 @@ export default function Home() {
           <div className="exchange"><span>توان خلاق مارکووا</span><i>⇄</i><span>ظرفیت محیطی ماکان</span></div>
         </div>
         <figure className="editorial-media collage motion delay-1">
-          <img src="/arena-lounge-clean.png" alt="نمای واقعی مانژ و فضای باشگاه" />
-          <img src="/entrance-mockup.png" alt="ماکاپ ورودی باشگاه" />
+          <img src={asset('/arena-lounge-clean.png')} alt="نمای واقعی مانژ و فضای باشگاه" />
+          <img src={asset('/entrance-mockup.png')} alt="ماکاپ ورودی باشگاه" />
           <Caption>همکاری تهاتری / منفعت متقابل</Caption>
         </figure>
       </section>
@@ -130,14 +133,14 @@ export default function Home() {
           </ul>
         </div>
         <figure className="editorial-media portrait-stack motion delay-1">
-          <img src="/arena-rail-clean.png" alt="نمای واقعی مانژ ماکان" />
-          <img src="/club-ground-clean.png" alt="محوطه واقعی باشگاه ماکان" />
+          <img src={asset('/arena-rail-clean.png')} alt="نمای واقعی مانژ ماکان" />
+          <img src={asset('/club-ground-clean.png')} alt="محوطه واقعی باشگاه ماکان" />
           <Caption>لوکیشن واقعی / پایه‌ی تولیدات آینده</Caption>
         </figure>
       </section>
 
       <section className="scene showcase" id="environment">
-        <img className="showcase-bg slow-zoom" src="/arena-banners.png" alt="ماکاپ بنرهای محیطی پیرامون مانژ" />
+        <img className="showcase-bg slow-zoom" src={asset('/arena-banners.png')} alt="ماکاپ بنرهای محیطی پیرامون مانژ" />
         <div className="showcase-shade" />
         <div className="showcase-copy motion">
           <span className="chapter light">۰۵ / تبلیغات محیطی</span>
@@ -155,8 +158,8 @@ export default function Home() {
           <div className="voucher-points"><b>مهمانان</b><b>شرکت‌کنندگان</b><b>برندگان</b><b>مدیریت VIP</b></div>
         </div>
         <figure className="editorial-media event-combo motion delay-1">
-          <img src="/event-branding.png" alt="ماکاپ هویت محیطی رویداد و جایگاه برندگان" />
-          <img src="/voucher-concept.png" alt="کانسپت ووچر مشترک ماکان و مارکووا" />
+          <img src={asset('/event-branding.png')} alt="ماکاپ هویت محیطی رویداد و جایگاه برندگان" />
+          <img src={asset('/voucher-concept.png')} alt="کانسپت ووچر مشترک ماکان و مارکووا" />
           <Caption>هویت رویداد + تجربه‌ی ووچر</Caption>
         </figure>
       </section>
@@ -174,7 +177,7 @@ export default function Home() {
           </ul>
         </div>
         <figure className="editorial-media cutout motion delay-1">
-          <img src="/club-ground-clean.png" alt="محوطه باشگاه ماکان" />
+          <img src={asset('/club-ground-clean.png')} alt="محوطه باشگاه ماکان" />
           <Caption>زیرساخت واقعی ماکان / بستر اجرای همکاری</Caption>
         </figure>
       </section>
@@ -194,7 +197,7 @@ export default function Home() {
       </section>
 
       <section className="scene closing" id="next">
-        <img className="closing-bg slow-zoom" src="/club-aerial-clean.png" alt="نمای هوایی باشگاه ماکان" />
+        <img className="closing-bg slow-zoom" src={asset('/club-aerial-clean.png')} alt="نمای هوایی باشگاه ماکان" />
         <div className="closing-shade" />
         <div className="closing-copy motion">
           <span className="chapter light">۰۹ / گام‌های بعدی</span>
@@ -202,7 +205,7 @@ export default function Home() {
           <div className="next-steps">
             <span><b>۱</b>جلسه جمع‌بندی اهداف</span><span><b>۲</b>بازدید و تعیین جانمایی</span><span><b>۳</b>تأیید پیوست مرحله نخست</span><span><b>۴</b>امضای قرارداد نهایی</span>
           </div>
-          <div className="closing-brand"><img src="/makan-logo.png" alt="ماکان" /><i>×</i><img src="/markova-logo.jpg" alt="مارکووا" /></div>
+          <div className="closing-brand"><img src={asset('/makan-logo.png')} alt="ماکان" /><i>×</i><img src={asset('/markova-logo.jpg')} alt="مارکووا" /></div>
         </div>
       </section>
     </main>
